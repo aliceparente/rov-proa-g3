@@ -2,7 +2,7 @@
 
 **Grupo G3 · Projeto PROA · ICTI/UFBA**
 
-🎬 **[Assista ao vídeo]((https://github.com/aliceparente/rov-proa-g3/releases/download/v1.0/rov-proa.mp4))**
+🎬 **[Assista ao vídeo](https://github.com/aliceparente/rov-proa-g3/releases/download/v1.0/rov-proa.mp4)**
 
 Vídeo educativo de 2:42 sobre os movimentos de um ROV (veículo operado à distância): ação e reação, os três propulsores, os seis graus de liberdade (surge, heave, yaw, sway, roll e pitch), a inércia na água, os testes em simulador e as aplicações dos ROVs.
 
