@@ -1,0 +1,16 @@
+[
+["c01", "Um carro anda para frente, para trás e faz curvas. Um robô submarino pode também subir, descer e até ficar parado no meio da água. Como ele faz isso?"],
+["c02", "Embaixo d'água não há chão para as rodas. Cada hélice joga água para um lado, e a água empurra o robô para o outro. É a ação e reação."],
+["c03", "O nosso ROV, um veículo operado à distância, tem três propulsores: dois nas laterais, deitados, e um no meio, apontando para cima."],
+["c04", "Um corpo na água pode se mover de seis jeitos: três deslocamentos e três giros. Chamamos isso de seis graus de liberdade."],
+["c05", "Os dois motores laterais empurrando igual fazem o robô avançar. Invertendo as hélices, ele volta. Esse movimento se chama surge."],
+["c06", "O motor do meio cuida da altura. Ele empurra a água para baixo e o robô sobe, ou o contrário, e o robô desce. É o heave."],
+["c07", "Para virar à direita no mesmo lugar, o motor esquerdo empurra para frente e o direito para trás. É o yaw, ou guinada."],
+["c08", "E se os dois empurrarem para frente, mas o esquerdo com mais força? O robô avança e vira à direita ao mesmo tempo: faz uma curva."],
+["c09", "Andar de lado, o sway, o nosso robô não consegue: nenhum motor empurra nessa direção. O jeito é virar, avançar e virar de volta."],
+["c10", "Faltam dois giros. Roll é tombar de lado, e pitch é levantar ou abaixar a frente. O nosso robô não controla nenhum deles com os motores."],
+["c11", "O motor leva um instante para ganhar força, e a água resiste ao movimento. Por isso pilotar um robô submarino é diferente de dirigir um carro: é preciso antecipar."],
+["c12", "No Projeto PROA, na UFBA, testamos esses movimentos num simulador. Quando o cálculo do giro faltava, o robô virtual não virava. Corrigimos, testamos de novo e ele virou."],
+["c13", "Com esses movimentos, ROVs inspecionam navios e barragens e observam recifes, reduzindo a necessidade de expor mergulhadores a riscos."],
+["c14", "Agora é com você: se o robô precisa subir e depois virar para a direita, quais motores você ligaria?"]
+]

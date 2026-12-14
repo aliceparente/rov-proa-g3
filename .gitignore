@@ -1,0 +1,7 @@
+node_modules/
+app/out/
+*.wav
+*.mp3
+*.mp4
+qa/
+.DS_Store

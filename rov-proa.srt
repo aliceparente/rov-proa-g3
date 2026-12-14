@@ -1,0 +1,252 @@
+1
+00:00:00,800 --> 00:00:02,220
+Um carro anda para frente,
+
+2
+00:00:02,220 --> 00:00:04,220
+para trás e faz curvas.
+
+3
+00:00:04,220 --> 00:00:06,500
+Um robô submarino pode também subir,
+
+4
+00:00:06,500 --> 00:00:09,640
+descer e até ficar parado no meio da água.
+
+5
+00:00:09,640 --> 00:00:11,090
+Como ele faz isso?
+
+6
+00:00:12,605 --> 00:00:14,952
+Embaixo d'água não há chão para as rodas.
+
+7
+00:00:14,952 --> 00:00:17,651
+Cada hélice joga água para um lado,
+
+8
+00:00:17,651 --> 00:00:19,790
+e a água empurra o robô para o outro.
+
+9
+00:00:19,790 --> 00:00:21,615
+É a ação e reação.
+
+10
+00:00:23,060 --> 00:00:26,260
+O nosso ROV, um veículo operado à distância,
+
+11
+00:00:26,260 --> 00:00:27,580
+tem três propulsores:
+
+12
+00:00:27,580 --> 00:00:29,100
+dois nas laterais,
+
+13
+00:00:29,100 --> 00:00:30,760
+deitados, e um no meio,
+
+14
+00:00:30,760 --> 00:00:32,310
+apontando para cima.
+
+15
+00:00:33,965 --> 00:00:36,225
+Um corpo na água pode se mover de seis
+
+16
+00:00:36,225 --> 00:00:36,825
+jeitos:
+
+17
+00:00:36,825 --> 00:00:39,305
+três deslocamentos e três giros.
+
+18
+00:00:39,305 --> 00:00:42,315
+Chamamos isso de seis graus de liberdade.
+
+19
+00:00:43,995 --> 00:00:46,291
+Os dois motores laterais empurrando igual
+
+20
+00:00:46,291 --> 00:00:47,750
+fazem o robô avançar.
+
+21
+00:00:47,750 --> 00:00:49,269
+Invertendo as hélices,
+
+22
+00:00:49,269 --> 00:00:49,781
+ele volta.
+
+23
+00:00:49,781 --> 00:00:52,265
+Esse movimento se chama surge.
+
+24
+00:00:53,765 --> 00:00:55,405
+O motor do meio cuida da altura.
+
+25
+00:00:55,405 --> 00:00:58,585
+Ele empurra a água para baixo e o robô sobe,
+
+26
+00:00:58,585 --> 00:01:00,665
+ou o contrário, e o robô desce.
+
+27
+00:01:00,665 --> 00:01:01,955
+É o heave.
+
+28
+00:01:03,310 --> 00:01:05,398
+Para virar à direita no mesmo lugar,
+
+29
+00:01:05,398 --> 00:01:07,855
+o motor esquerdo empurra para frente e o
+
+30
+00:01:07,855 --> 00:01:08,719
+direito para trás.
+
+31
+00:01:08,719 --> 00:01:11,180
+É o yaw, ou guinada.
+
+32
+00:01:12,690 --> 00:01:14,426
+E se os dois empurrarem para frente,
+
+33
+00:01:14,426 --> 00:01:16,403
+mas o esquerdo com mais força?
+
+34
+00:01:16,403 --> 00:01:19,084
+O robô avança e vira à direita ao mesmo
+
+35
+00:01:19,084 --> 00:01:19,559
+tempo:
+
+36
+00:01:19,559 --> 00:01:21,120
+faz uma curva.
+
+37
+00:01:22,545 --> 00:01:24,145
+Andar de lado, o sway,
+
+38
+00:01:24,145 --> 00:01:25,905
+o nosso robô não consegue:
+
+39
+00:01:25,905 --> 00:01:28,225
+nenhum motor empurra nessa direção.
+
+40
+00:01:28,225 --> 00:01:31,595
+O jeito é virar, avançar e virar de volta.
+
+41
+00:01:33,180 --> 00:01:34,600
+Faltam dois giros.
+
+42
+00:01:34,600 --> 00:01:36,280
+Roll é tombar de lado,
+
+43
+00:01:36,280 --> 00:01:39,140
+e pitch é levantar ou abaixar a frente.
+
+44
+00:01:39,140 --> 00:01:41,820
+O nosso robô não controla nenhum deles com
+
+45
+00:01:41,820 --> 00:01:42,750
+os motores.
+
+46
+00:01:46,300 --> 00:01:48,620
+O motor leva um instante para ganhar força,
+
+47
+00:01:48,620 --> 00:01:50,440
+e a água resiste ao movimento.
+
+48
+00:01:50,440 --> 00:01:52,980
+Por isso pilotar um robô submarino é
+
+49
+00:01:52,980 --> 00:01:54,680
+diferente de dirigir um carro:
+
+50
+00:01:54,680 --> 00:01:56,870
+é preciso antecipar.
+
+51
+00:01:58,560 --> 00:02:00,100
+No Projeto PROA, na UFBA,
+
+52
+00:02:00,100 --> 00:02:02,300
+testamos esses movimentos num simulador.
+
+53
+00:02:02,300 --> 00:02:04,380
+Quando o cálculo do giro faltava,
+
+54
+00:02:04,380 --> 00:02:06,240
+o robô virtual não virava.
+
+55
+00:02:06,240 --> 00:02:09,590
+Corrigimos, testamos de novo e ele virou.
+
+56
+00:02:11,025 --> 00:02:12,005
+Com esses movimentos,
+
+57
+00:02:12,005 --> 00:02:15,125
+ROVs inspecionam navios e barragens e
+
+58
+00:02:15,125 --> 00:02:16,405
+observam recifes,
+
+59
+00:02:16,405 --> 00:02:18,165
+reduzindo a necessidade de expor
+
+60
+00:02:18,165 --> 00:02:19,795
+mergulhadores a riscos.
+
+61
+00:02:21,540 --> 00:02:22,460
+Agora é com você:
+
+62
+00:02:22,460 --> 00:02:25,500
+se o robô precisa subir e depois virar para
+
+63
+00:02:25,500 --> 00:02:28,420
+a direita, quais motores você ligaria?
+
